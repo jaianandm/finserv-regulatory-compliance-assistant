@@ -1,0 +1,122 @@
+[
+  {
+    "id": "Q001",
+    "question": "What are the Know Your Customer requirements for high risk customers?",
+    "region_cluster": "india",
+    "expected_document_ids": ["RBI_001"],
+    "must_have_terms": ["customer due diligence", "enhanced due diligence", "high risk", "monitoring"],
+    "expected_answer_summary": "High-risk customers require customer due diligence, enhanced due diligence, risk categorisation and ongoing monitoring under RBI KYC requirements."
+  },
+  {
+    "id": "Q002",
+    "question": "What controls apply to a non-KYC verified entity in a high-risk jurisdiction?",
+    "region_cluster": "india",
+    "expected_document_ids": ["RBI_001"],
+    "must_have_terms": ["KYC", "customer due diligence", "high risk", "enhanced due diligence"],
+    "expected_answer_summary": "A non-KYC verified entity in a high-risk jurisdiction should be subject to KYC verification, customer due diligence, enhanced due diligence and compliance escalation."
+  },
+  {
+    "id": "Q003",
+    "question": "What are the priority sector lending reporting requirements for NBFCs?",
+    "region_cluster": "india",
+    "expected_document_ids": ["RBI_002"],
+    "must_have_terms": ["priority sector", "NBFC", "reporting", "lending"],
+    "expected_answer_summary": "NBFC lending transactions may require priority sector classification, eligibility checks and reporting under RBI Priority Sector Lending directions."
+  },
+  {
+    "id": "Q004",
+    "question": "What are Tier 1 capital requirements under Basel III?",
+    "region_cluster": "global",
+    "expected_document_ids": ["BASEL_001", "BASEL_002"],
+    "must_have_terms": ["Tier 1", "capital", "Basel III", "capital adequacy"],
+    "expected_answer_summary": "Basel III defines capital adequacy requirements including Tier 1 capital, capital buffers and minimum capital expectations."
+  },
+  {
+    "id": "Q005",
+    "question": "When is appropriateness assessment required under MiFID II?",
+    "region_cluster": "europe",
+    "expected_document_ids": ["EU_001", "EU_003"],
+    "must_have_terms": ["appropriateness", "MiFID II", "client", "complex product"],
+    "expected_answer_summary": "MiFID II appropriateness assessment is relevant when investment firms provide certain services involving complex products, non-advised services or retail clients."
+  },
+  {
+    "id": "Q006",
+    "question": "What is MiFIR used for in financial instrument markets?",
+    "region_cluster": "europe",
+    "expected_document_ids": ["EU_002"],
+    "must_have_terms": ["MiFIR", "financial instruments", "transparency", "transaction reporting"],
+    "expected_answer_summary": "MiFIR covers markets in financial instruments, including transparency, transaction reporting and trading venue obligations."
+  },
+  {
+    "id": "Q007",
+    "question": "What is Regulation Best Interest for retail customers?",
+    "region_cluster": "us",
+    "expected_document_ids": ["US_001"],
+    "must_have_terms": ["Regulation Best Interest", "retail customer", "broker-dealer", "recommendation"],
+    "expected_answer_summary": "Regulation Best Interest sets a broker-dealer standard of conduct when making recommendations to retail customers."
+  },
+  {
+    "id": "Q008",
+    "question": "What capital adequacy rules apply to FDIC-supervised institutions?",
+    "region_cluster": "us",
+    "expected_document_ids": ["US_003"],
+    "must_have_terms": ["FDIC", "capital adequacy", "risk-weighted assets", "regulatory capital"],
+    "expected_answer_summary": "12 CFR Part 324 covers capital adequacy requirements for FDIC-supervised institutions, including regulatory capital and risk-weighted asset treatment."
+  },
+  {
+    "id": "Q009",
+    "question": "What capital adequacy rules apply to Federal Reserve regulated institutions?",
+    "region_cluster": "us",
+    "expected_document_ids": ["US_002"],
+    "must_have_terms": ["capital adequacy", "Federal Reserve", "regulatory capital", "risk-weighted assets"],
+    "expected_answer_summary": "12 CFR Part 217 covers capital adequacy requirements for Federal Reserve Board-regulated institutions, including regulatory capital and risk-weighted assets."
+  },
+  {
+    "id": "Q010",
+    "question": "What regulatory obligations may apply to a cross-border payment?",
+    "region_cluster": "india",
+    "expected_document_ids": ["RBI_001"],
+    "must_have_terms": ["wire transfer", "originator", "beneficiary", "record keeping"],
+    "expected_answer_summary": "Cross-border payment screening should consider wire transfer information, originator and beneficiary details, record keeping and transaction monitoring."
+  },
+  {
+    "id": "Q011",
+    "question": "What information should be captured for wire transfers under RBI KYC requirements?",
+    "region_cluster": "india",
+    "expected_document_ids": ["RBI_001"],
+    "must_have_terms": ["wire transfer", "originator", "beneficiary", "information"],
+    "expected_answer_summary": "Wire transfer processing should capture originator and beneficiary information to support traceability, monitoring and compliance review under RBI KYC requirements."
+  },
+  {
+    "id": "Q012",
+    "question": "What customer due diligence expectations apply under RBI KYC requirements?",
+    "region_cluster": "india",
+    "expected_document_ids": ["RBI_001"],
+    "must_have_terms": ["customer due diligence", "identity", "beneficial owner", "verification"],
+    "expected_answer_summary": "RBI KYC requirements expect customer due diligence, identity verification and beneficial ownership checks before establishing or continuing regulated relationships."
+  },
+  {
+    "id": "Q013",
+    "question": "What investor protection obligations apply to retail clients under MiFID II?",
+    "region_cluster": "europe",
+    "expected_document_ids": ["EU_001", "EU_003"],
+    "must_have_terms": ["retail client", "investor protection", "appropriateness", "information"],
+    "expected_answer_summary": "MiFID II investor protection obligations include providing appropriate information, assessing appropriateness where required and protecting retail clients from unsuitable financial products."
+  },
+  {
+    "id": "Q014",
+    "question": "What obligations apply to broker-dealers when making recommendations to retail customers?",
+    "region_cluster": "us",
+    "expected_document_ids": ["US_001"],
+    "must_have_terms": ["broker-dealer", "retail customer", "recommendation", "best interest"],
+    "expected_answer_summary": "Broker-dealers must act in the best interest of retail customers when making recommendations and manage conflicts under Regulation Best Interest."
+  },
+  {
+    "id": "Q015",
+    "question": "What are the key Basel III capital adequacy concepts?",
+    "region_cluster": "global",
+    "expected_document_ids": ["BASEL_001", "BASEL_002"],
+    "must_have_terms": ["capital", "capital adequacy", "risk-weighted assets", "leverage"],
+    "expected_answer_summary": "Basel III capital adequacy concepts include regulatory capital, risk-weighted assets, leverage ratio and capital buffers."
+  }
+]

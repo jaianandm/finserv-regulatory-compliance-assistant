@@ -1,0 +1,1072 @@
+{
+  "summary": {
+    "total_questions": 15,
+    "metric_averages": {
+      "answer_relevance": 0.6783,
+      "context_precision": 0.9333,
+      "context_recall": 0.85,
+      "faithfulness_proxy": 1.0,
+      "answer_term_coverage": 0.65
+    },
+    "failures": [
+      {
+        "id": "Q006",
+        "question": "What is MiFIR used for in financial instrument markets?",
+        "scores": {
+          "answer_relevance": 0.4201,
+          "context_precision": 0.0,
+          "context_recall": 0.5,
+          "faithfulness_proxy": 1.0,
+          "answer_term_coverage": 0.25
+        },
+        "retrieved_document_ids": [
+          "EU_003",
+          "EU_003",
+          "EU_001",
+          "EU_001"
+        ]
+      }
+    ]
+  },
+  "results": [
+    {
+      "id": "Q001",
+      "question": "What are the Know Your Customer requirements for high risk customers?",
+      "region_cluster": "india",
+      "expected_document_ids": [
+        "RBI_001"
+      ],
+      "retrieved_document_ids": [
+        "RBI_001",
+        "RBI_001",
+        "RBI_001",
+        "RBI_001"
+      ],
+      "scores": {
+        "answer_relevance": 0.6128,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness_proxy": 1.0,
+        "answer_term_coverage": 0.5
+      },
+      "status": "success",
+      "answer": "Answer:\nHigh-risk customers shall be categorized as such and accounts opened in non-face-to-face mode shall be subjected to enhanced monitoring until the identity of the customer is verified in face-to-face manner or through V-CIP.\n\nApplicable Regulations:\n- Master Direction - Know Your Customer (KYC) Direction, 2016 [C1]\n\nReasoning:\n- High-risk customers are defined as such and require enhanced due diligence measures, including enhanced monitoring, until their identity can be verified [C2].\n- Enhanced monitoring includes ongoing review of risk categorization, periodic review at least once in six months, and the need for applying enhanced due diligence measures [C4].\n\nCompliance Notes:\n- Financial institutions must have a risk-based approach to categorize customers as high-risk and apply enhanced due diligence measures.\n\nLimitations:\n- None\n\nCitations Used:\n- [C1] Master Direction - Know Your Customer (KYC) Direction, 2016, page 23\n- [C2] Master Direction - Know Your Customer (KYC) Direction, 2016, page 46\n- [C4] Master Direction - Know Your Customer (KYC) Direction, 2016, page 39",
+      "citations": [
+        {
+          "citation_id": "C1",
+          "document_title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "23",
+          "chunk_id": "RBI_001_p23_c1",
+          "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+          "rerank_score": 1.4222476482391357,
+          "hybrid_score": 0.5465112928963581
+        },
+        {
+          "citation_id": "C2",
+          "document_title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "46",
+          "chunk_id": "RBI_001_p46_c1",
+          "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+          "rerank_score": 1.3417503833770752,
+          "hybrid_score": 0.18729417314666627
+        },
+        {
+          "citation_id": "C3",
+          "document_title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "21",
+          "chunk_id": "RBI_001_p21_c1",
+          "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+          "rerank_score": 0.22669336199760437,
+          "hybrid_score": 0.65
+        },
+        {
+          "citation_id": "C4",
+          "document_title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "39",
+          "chunk_id": "RBI_001_p39_c1",
+          "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+          "rerank_score": -0.9646576046943665,
+          "hybrid_score": 0.5830092772403699
+        }
+      ]
+    },
+    {
+      "id": "Q002",
+      "question": "What controls apply to a non-KYC verified entity in a high-risk jurisdiction?",
+      "region_cluster": "india",
+      "expected_document_ids": [
+        "RBI_001"
+      ],
+      "retrieved_document_ids": [
+        "RBI_001",
+        "RBI_001",
+        "RBI_001",
+        "RBI_001"
+      ],
+      "scores": {
+        "answer_relevance": 0.6582,
+        "context_precision": 1.0,
+        "context_recall": 0.75,
+        "faithfulness_proxy": 1.0,
+        "answer_term_coverage": 0.5
+      },
+      "status": "success",
+      "answer": "Answer:\nA non-KYC verified entity in a high-risk jurisdiction must implement enhanced due diligence measures, including monitoring transactions and reporting suspicious activities to the Reserve Bank of India (RBI) and other appropriate authorities.\n\nApplicable Regulations:\n- Master Direction - Know Your Customer (KYC) Direction, 2016 [C1]\n\nReasoning:\n- A Risk-Based Approach (RBA) must be applied for mitigation and management of risks, including those identified through national risk assessment [C1]. High-risk customers require more intensified monitoring, including periodic review of risk categorization at least once in six months [C3].\n\nCompliance Notes:\n- The entity should designate a person to ensure overall compliance with the obligations imposed under Chapter IV of the PML Act and the Rules.\n\nLimitations:\n- None\n\nCitations Used:\n- [C1] Master Direction - Know Your Customer (KYC) Direction, 2016, page 17\n- [C3] Master Direction - Know Your Customer (KYC) Direction, 2016, page 39",
+      "citations": [
+        {
+          "citation_id": "C1",
+          "document_title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "17",
+          "chunk_id": "RBI_001_p17_c1",
+          "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+          "rerank_score": -2.1564133167266846,
+          "hybrid_score": 0.1132935896541535
+        },
+        {
+          "citation_id": "C2",
+          "document_title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "40",
+          "chunk_id": "RBI_001_p40_c1",
+          "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+          "rerank_score": -3.3885974884033203,
+          "hybrid_score": 0.591815895249891
+        },
+        {
+          "citation_id": "C3",
+          "document_title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "39",
+          "chunk_id": "RBI_001_p39_c1",
+          "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+          "rerank_score": -4.1047468185424805,
+          "hybrid_score": 0.07905463104216673
+        },
+        {
+          "citation_id": "C4",
+          "document_title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "7",
+          "chunk_id": "RBI_001_p7_c1",
+          "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+          "rerank_score": -4.249246120452881,
+          "hybrid_score": 0.39426519244857106
+        }
+      ]
+    },
+    {
+      "id": "Q003",
+      "question": "What are the priority sector lending reporting requirements for NBFCs?",
+      "region_cluster": "india",
+      "expected_document_ids": [
+        "RBI_002"
+      ],
+      "retrieved_document_ids": [
+        "RBI_002",
+        "RBI_002",
+        "RBI_002",
+        "RBI_002"
+      ],
+      "scores": {
+        "answer_relevance": 0.7994,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness_proxy": 1.0,
+        "answer_term_coverage": 0.75
+      },
+      "status": "success",
+      "answer": "Answer:\nNBFCs must report priority sector lending (PSL) under respective categories, including agriculture and MSME, subject to conditions specified in paras 22 and 23.\n\nApplicable Regulations:\n- Master Directions - Priority Sector Lending, 2025 [C1]\n\nReasoning:\n- NBFCs can lend to registered MFIs for on-lending to individuals and SHGs/JLGs under para 9.5 (i) [C1], subject to conditions specified in para 22.\n- Loans up to \u20b910 lakh per borrower are eligible for PSL classification under agriculture, subject to conditions specified in para 23 (i) [C4].\n- NBFCs must maintain disaggregated data of such loans and obtain external auditors\u2019 certificates from the NBFCs confirming that on-lending benefit has not been claimed from any other bank [C4].\n\nCompliance Notes:\n- NBFCs must ensure adherence to specified conditions for PSL classification.\n\nLimitations:\n- None\n\nCitations Used:\n- [C1] Master Directions - Priority Sector Lending, 2025, page 14\n- [C2] Not applicable\n- [C3] Not applicable\n- [C4] Master Directions - Priority Sector Lending, 2025, page 24",
+      "citations": [
+        {
+          "citation_id": "C1",
+          "document_title": "Master Directions - Priority Sector Lending, 2025",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "14",
+          "chunk_id": "RBI_002_p14_c1",
+          "source_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/128MD66C4DDCB167C4DC9A5BD913570CB3D47.PDF",
+          "rerank_score": 5.341046333312988,
+          "hybrid_score": 1.0
+        },
+        {
+          "citation_id": "C2",
+          "document_title": "Master Directions - Priority Sector Lending, 2025",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "21",
+          "chunk_id": "RBI_002_p21_c1",
+          "source_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/128MD66C4DDCB167C4DC9A5BD913570CB3D47.PDF",
+          "rerank_score": 4.485981464385986,
+          "hybrid_score": 0.2799771988546905
+        },
+        {
+          "citation_id": "C3",
+          "document_title": "Master Directions - Priority Sector Lending, 2025",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "23",
+          "chunk_id": "RBI_002_p23_c1",
+          "source_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/128MD66C4DDCB167C4DC9A5BD913570CB3D47.PDF",
+          "rerank_score": 4.072455406188965,
+          "hybrid_score": 0.32681049884599833
+        },
+        {
+          "citation_id": "C4",
+          "document_title": "Master Directions - Priority Sector Lending, 2025",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "24",
+          "chunk_id": "RBI_002_p24_c1",
+          "source_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/128MD66C4DDCB167C4DC9A5BD913570CB3D47.PDF",
+          "rerank_score": 3.673194408416748,
+          "hybrid_score": 0.21179191186448146
+        }
+      ]
+    },
+    {
+      "id": "Q004",
+      "question": "What are Tier 1 capital requirements under Basel III?",
+      "region_cluster": "global",
+      "expected_document_ids": [
+        "BASEL_001",
+        "BASEL_002"
+      ],
+      "retrieved_document_ids": [
+        "BASEL_001",
+        "BASEL_001",
+        "BASEL_001",
+        "BASEL_001"
+      ],
+      "scores": {
+        "answer_relevance": 0.817,
+        "context_precision": 1.0,
+        "context_recall": 0.75,
+        "faithfulness_proxy": 1.0,
+        "answer_term_coverage": 0.75
+      },
+      "status": "success",
+      "answer": "Answer:\nThe Tier 1 capital requirement under Basel III is phased in between 2013 and 2015, with a minimum of 4.5% by 2015.\n\nApplicable Regulations:\n- Basel III: Finalising post-crisis reforms [C2]\n\nReasoning:\n- The Tier 1 capital requirement is increased to 4.5% by 2015 as stated in paragraph (b) on page 36 of the document, which outlines the phasing-in of minimum Common Equity Tier 1 and Tier 1 requirements.\n\nCompliance Notes:\n- Banks must meet the new minimum requirements for risk-weighted assets starting from January 1, 2013.\n\nLimitations:\n- None\n\nCitations Used:\n- [C2] Basel III: Finalising post-crisis reforms, page 36",
+      "citations": [
+        {
+          "citation_id": "C1",
+          "document_title": "Basel III: Finalising post-crisis reforms",
+          "regulator": "BIS Basel Committee",
+          "jurisdiction": "Global",
+          "page_number": "29",
+          "chunk_id": "BASEL_001_p29_c1",
+          "source_url": "https://www.bis.org/bcbs/publ/d424.pdf",
+          "rerank_score": 7.339653015136719,
+          "hybrid_score": 0.4123006346312089
+        },
+        {
+          "citation_id": "C2",
+          "document_title": "Basel III: Finalising post-crisis reforms",
+          "regulator": "BIS Basel Committee",
+          "jurisdiction": "Global",
+          "page_number": "36",
+          "chunk_id": "BASEL_001_p36_c1",
+          "source_url": "https://www.bis.org/bcbs/publ/d424.pdf",
+          "rerank_score": 7.207944869995117,
+          "hybrid_score": 0.5601547989837898
+        },
+        {
+          "citation_id": "C3",
+          "document_title": "Basel III: Finalising post-crisis reforms",
+          "regulator": "BIS Basel Committee",
+          "jurisdiction": "Global",
+          "page_number": "35",
+          "chunk_id": "BASEL_001_p35_c1",
+          "source_url": "https://www.bis.org/bcbs/publ/d424.pdf",
+          "rerank_score": 6.552387714385986,
+          "hybrid_score": 0.35
+        },
+        {
+          "citation_id": "C4",
+          "document_title": "Basel III: Finalising post-crisis reforms",
+          "regulator": "BIS Basel Committee",
+          "jurisdiction": "Global",
+          "page_number": "75",
+          "chunk_id": "BASEL_001_p75_c1",
+          "source_url": "https://www.bis.org/bcbs/publ/d424.pdf",
+          "rerank_score": 6.340946674346924,
+          "hybrid_score": 0.026583973691751868
+        }
+      ]
+    },
+    {
+      "id": "Q005",
+      "question": "When is appropriateness assessment required under MiFID II?",
+      "region_cluster": "europe",
+      "expected_document_ids": [
+        "EU_001",
+        "EU_003"
+      ],
+      "retrieved_document_ids": [
+        "EU_003",
+        "EU_003",
+        "EU_003",
+        "EU_003"
+      ],
+      "scores": {
+        "answer_relevance": 0.7829,
+        "context_precision": 1.0,
+        "context_recall": 0.75,
+        "faithfulness_proxy": 1.0,
+        "answer_term_coverage": 0.75
+      },
+      "status": "success",
+      "answer": "Answer:\nAn appropriateness assessment under MiFID II is required when a firm provides non-advised services to a client, unless the transaction falls within the execution-only exemption.\n\nApplicable Regulations:\n- Article 25(3) and (4) of MiFID II\n- Articles 55 to 57 of the Delegated Regulation\n\nReasoning:\n- An appropriateness assessment is required for non-advised services, as stated in Guideline 12 [C1]. \n- The execution-only exemption applies when certain conditions are met, including that the client has been informed about the appropriateness assessment and its purpose [C2].\n\nCompliance Notes:\n- Firms should ensure they have procedures and controls in place to determine situations where an appropriateness assessment is required.\n\nLimitations:\n- None\n\nCitations Used:\n- [C1] Guidelines on certain aspects of the MiFID II appropriateness and execution-only requirements, page 23\n- [C2] Guidelines on certain aspects of the MiFID II appropriateness and execution-only requirements, page 6",
+      "citations": [
+        {
+          "citation_id": "C1",
+          "document_title": "Guidelines on certain aspects of the MiFID II appropriateness and execution-only requirements",
+          "regulator": "ESMA",
+          "jurisdiction": "European Union",
+          "page_number": "23",
+          "chunk_id": "EU_003_p23_c1",
+          "source_url": "https://www.esma.europa.eu/sites/default/files/library/esma35-43-3006_gls_on_certain_aspects_of_the_mifid_ii_appropriateness_and_execution-only_requirements_en.pdf",
+          "rerank_score": 6.0919342041015625,
+          "hybrid_score": 0.5691936766630106
+        },
+        {
+          "citation_id": "C2",
+          "document_title": "Guidelines on certain aspects of the MiFID II appropriateness and execution-only requirements",
+          "regulator": "ESMA",
+          "jurisdiction": "European Union",
+          "page_number": "6",
+          "chunk_id": "EU_003_p6_c1",
+          "source_url": "https://www.esma.europa.eu/sites/default/files/library/esma35-43-3006_gls_on_certain_aspects_of_the_mifid_ii_appropriateness_and_execution-only_requirements_en.pdf",
+          "rerank_score": 5.574627876281738,
+          "hybrid_score": 0.6538755376231244
+        },
+        {
+          "citation_id": "C3",
+          "document_title": "Guidelines on certain aspects of the MiFID II appropriateness and execution-only requirements",
+          "regulator": "ESMA",
+          "jurisdiction": "European Union",
+          "page_number": "20",
+          "chunk_id": "EU_003_p20_c1",
+          "source_url": "https://www.esma.europa.eu/sites/default/files/library/esma35-43-3006_gls_on_certain_aspects_of_the_mifid_ii_appropriateness_and_execution-only_requirements_en.pdf",
+          "rerank_score": 4.73867130279541,
+          "hybrid_score": 0.20187689805082235
+        },
+        {
+          "citation_id": "C4",
+          "document_title": "Guidelines on certain aspects of the MiFID II appropriateness and execution-only requirements",
+          "regulator": "ESMA",
+          "jurisdiction": "European Union",
+          "page_number": "3",
+          "chunk_id": "EU_003_p3_c1",
+          "source_url": "https://www.esma.europa.eu/sites/default/files/library/esma35-43-3006_gls_on_certain_aspects_of_the_mifid_ii_appropriateness_and_execution-only_requirements_en.pdf",
+          "rerank_score": 4.723213195800781,
+          "hybrid_score": 0.2176287047455972
+        }
+      ]
+    },
+    {
+      "id": "Q006",
+      "question": "What is MiFIR used for in financial instrument markets?",
+      "region_cluster": "europe",
+      "expected_document_ids": [
+        "EU_002"
+      ],
+      "retrieved_document_ids": [
+        "EU_003",
+        "EU_003",
+        "EU_001",
+        "EU_001"
+      ],
+      "scores": {
+        "answer_relevance": 0.4201,
+        "context_precision": 0.0,
+        "context_recall": 0.5,
+        "faithfulness_proxy": 1.0,
+        "answer_term_coverage": 0.25
+      },
+      "status": "fallback",
+      "answer": "Answer:\nThe system retrieved relevant regulatory context, but the local LLM was not available to generate a full natural-language answer.\n\nLLM Error: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=240)\n\nMost Relevant Regulatory Evidence:\n\n[C1] Guidelines on certain aspects of the MiFID II appropriateness and execution-only requirements, Regulator: ESMA, Jurisdiction: European Union, Page: 4\nEvidence: ESMA PUBLIC USE 4 II. Legislative references and definitions Legislative references ESMA Regulation Regulation (EU) No 1095/2010 of the European Parliament and of the Council of 24 November 2010 establishing a European Supervisory Authority (European Securities and Markets Authority), amending Decision No 716/2009/EC and repealing Commission Decision 2009/77/EC1 MiFID II Directive 2014/65/EU of the European Parliament and of the Council of 15 May 2014 on markets in financial instruments and amen...\n\n[C2] Guidelines on certain aspects of the MiFID II appropriateness and execution-only requirements, Regulator: ESMA, Jurisdiction: European Union, Page: 5\nEvidence: ESMA PUBLIC USE 5 III. Purpose 4. These guidelines are based on Article 16(1) of the ESMA Regulation. The purpose of these guidelines is to clarify the application of certain aspects of the MiFID II appropriateness and execution -only requirements in order to ensure the common, uniform, and consistent application of, respectively, Article 25(3) of MiFID II and of Articles 55 and 56 of the MiFID II Delegated Regulation as well as of Article 25(4) of MiFID II and of Article 57 of the MiFID II Dele...\n\n[C3] Directive 2014/65/EU on markets in financial instruments (MiFID II), Regulator: European Parliament and Council / EUR-Lex, Jurisdiction: European Union, Page: 71\nEvidence: (b) appropriate criteria are set for initial and ongoing admission to trading of financial instruments of issuers on the market; (c) on initial admission to trading of financial instruments on the market there is sufficient information published to enable investors to make an informed judgment about whether or not to invest in the financial instruments, either an appropriate admission document or a prospectus if the requirements laid down in Directive 2003/71/EC are applicable in respect of a pu...\n\n[C4] Directive 2014/65/EU on markets in financial instruments (MiFID II), Regulator: European Parliament and Council / EUR-Lex, Jurisdiction: European Union, Page: 35\nEvidence: (24) \u2018trading venue\u2019 means a regulated market, an MTF or an OTF; (25) \u2018liquid market\u2019 means a market for a financial instrument or a class of financial instruments, where there are ready and willing buyers and sellers on a continuous basis, assessed in accordance with the following criteria, taking into consideration the specific market structures of the particular financial instrument or of the particular class of financial instruments: (a) the average frequency and size of transactions over a ...\n\nLimitations:\nThis is an extractive fallback response. Start Ollama/local LLM to generate the final audit-ready answer.",
+      "citations": [
+        {
+          "citation_id": "C1",
+          "document_title": "Guidelines on certain aspects of the MiFID II appropriateness and execution-only requirements",
+          "regulator": "ESMA",
+          "jurisdiction": "European Union",
+          "page_number": "4",
+          "chunk_id": "EU_003_p4_c1",
+          "source_url": "https://www.esma.europa.eu/sites/default/files/library/esma35-43-3006_gls_on_certain_aspects_of_the_mifid_ii_appropriateness_and_execution-only_requirements_en.pdf",
+          "rerank_score": 0.18984946608543396,
+          "hybrid_score": 0.35382936323772957
+        },
+        {
+          "citation_id": "C2",
+          "document_title": "Guidelines on certain aspects of the MiFID II appropriateness and execution-only requirements",
+          "regulator": "ESMA",
+          "jurisdiction": "European Union",
+          "page_number": "5",
+          "chunk_id": "EU_003_p5_c1",
+          "source_url": "https://www.esma.europa.eu/sites/default/files/library/esma35-43-3006_gls_on_certain_aspects_of_the_mifid_ii_appropriateness_and_execution-only_requirements_en.pdf",
+          "rerank_score": -2.329434871673584,
+          "hybrid_score": 0.12861712445856893
+        },
+        {
+          "citation_id": "C3",
+          "document_title": "Directive 2014/65/EU on markets in financial instruments (MiFID II)",
+          "regulator": "European Parliament and Council / EUR-Lex",
+          "jurisdiction": "European Union",
+          "page_number": "71",
+          "chunk_id": "EU_001_p71_c1",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32014L0065",
+          "rerank_score": -2.8483924865722656,
+          "hybrid_score": 0.05463026934925416
+        },
+        {
+          "citation_id": "C4",
+          "document_title": "Directive 2014/65/EU on markets in financial instruments (MiFID II)",
+          "regulator": "European Parliament and Council / EUR-Lex",
+          "jurisdiction": "European Union",
+          "page_number": "35",
+          "chunk_id": "EU_001_p35_c1",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32014L0065",
+          "rerank_score": -2.919384479522705,
+          "hybrid_score": 0.5239869567509527
+        }
+      ]
+    },
+    {
+      "id": "Q007",
+      "question": "What is Regulation Best Interest for retail customers?",
+      "region_cluster": "us",
+      "expected_document_ids": [
+        "US_001"
+      ],
+      "retrieved_document_ids": [
+        "US_001",
+        "US_001",
+        "US_001",
+        "US_001"
+      ],
+      "scores": {
+        "answer_relevance": 0.6515,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness_proxy": 1.0,
+        "answer_term_coverage": 1.0
+      },
+      "status": "success",
+      "answer": "Answer:\nRegulation Best Interest requires broker-dealers to act in the best interest of retail customers at the time a recommendation is made, without placing their financial or other interests ahead of those of the customer.\n\nApplicable Regulations:\n- Regulation Best Interest (Exchange Act rule) [C3]\n\nReasoning:\n- Regulation Best Interest enhances the current standard of conduct for broker-dealers and codifies it in an Exchange Act rule, requiring them to act in the best interest of retail customers at the time a recommendation is made. This is stated in [C3] on page 389.\n\nCompliance Notes:\n- Broker-dealers must establish policies and procedures reasonably designed to identify and fully and fairly disclose material facts about conflicts of interest.\n\nLimitations:\n- None\n\nCitations Used:\n- [C1] Regulation Best Interest: The Broker-Dealer Standard of Conduct, page 630\n- [C2] Regulation Best Interest: The Broker-Dealer Standard of Conduct, page 509\n- [C3] Regulation Best Interest: The Broker-Dealer Standard of Conduct, page 389",
+      "citations": [
+        {
+          "citation_id": "C1",
+          "document_title": "Regulation Best Interest: The Broker-Dealer Standard of Conduct",
+          "regulator": "SEC",
+          "jurisdiction": "United States",
+          "page_number": "630",
+          "chunk_id": "US_001_p630_c1",
+          "source_url": "https://www.sec.gov/files/rules/final/2019/34-86031.pdf",
+          "rerank_score": 8.535734176635742,
+          "hybrid_score": 0.65
+        },
+        {
+          "citation_id": "C2",
+          "document_title": "Regulation Best Interest: The Broker-Dealer Standard of Conduct",
+          "regulator": "SEC",
+          "jurisdiction": "United States",
+          "page_number": "509",
+          "chunk_id": "US_001_p509_c1",
+          "source_url": "https://www.sec.gov/files/rules/final/2019/34-86031.pdf",
+          "rerank_score": 8.376729011535645,
+          "hybrid_score": 0.018629068906486093
+        },
+        {
+          "citation_id": "C3",
+          "document_title": "Regulation Best Interest: The Broker-Dealer Standard of Conduct",
+          "regulator": "SEC",
+          "jurisdiction": "United States",
+          "page_number": "389",
+          "chunk_id": "US_001_p389_c1",
+          "source_url": "https://www.sec.gov/files/rules/final/2019/34-86031.pdf",
+          "rerank_score": 8.0034761428833,
+          "hybrid_score": 0.0
+        },
+        {
+          "citation_id": "C4",
+          "document_title": "Regulation Best Interest: The Broker-Dealer Standard of Conduct",
+          "regulator": "SEC",
+          "jurisdiction": "United States",
+          "page_number": "374",
+          "chunk_id": "US_001_p374_c1",
+          "source_url": "https://www.sec.gov/files/rules/final/2019/34-86031.pdf",
+          "rerank_score": 7.601230621337891,
+          "hybrid_score": 0.3345442876231761
+        }
+      ]
+    },
+    {
+      "id": "Q008",
+      "question": "What capital adequacy rules apply to FDIC-supervised institutions?",
+      "region_cluster": "us",
+      "expected_document_ids": [
+        "US_003"
+      ],
+      "retrieved_document_ids": [
+        "US_003",
+        "US_003",
+        "US_003",
+        "US_003"
+      ],
+      "scores": {
+        "answer_relevance": 0.5224,
+        "context_precision": 1.0,
+        "context_recall": 0.75,
+        "faithfulness_proxy": 1.0,
+        "answer_term_coverage": 0.5
+      },
+      "status": "success",
+      "answer": "Answer:\nAn FDIC-supervised institution may assign a risk weight using the SSFA in \u00a7 324.43 to an nth-to-default credit derivative in accordance with this paragraph (i).\n\nApplicable Regulations:\n- 12 CFR Part 324 - Capital Adequacy of FDIC-Supervised Institutions, specifically paragraphs (h)(1), (i)(1)-(4)\n\nReasoning:\n- An FDIC-supervised institution may assign a risk weight using the SSFA in \u00a7 324.43 to an nth-to-default credit derivative as long as it determines its exposure in the nth-to-default credit derivative as the largest notional amount of all the underlying exposures, and calculates the attachment point and detachment point of its exposure according to paragraphs (i)(2)(i) and (ii). If the institution does not use the SSFA, it must assign a risk weight of 1,250 percent to the exposure. \n\nCompliance Notes:\n- The FDIC-supervised institution must determine its exposure in the nth-to-default credit derivative as the largest notional amount of all the underlying exposures.\n\nLimitations:\n- This answer is based on the provided text and may not be comprehensive or up-to-date.\n\nCitations Used:\n- [C4] 12 CFR Part 324 - Capital Adequacy of FDIC-Supervised Institutions, specifically paragraphs (h)(1), (i)(1)-(4)",
+      "citations": [
+        {
+          "citation_id": "C1",
+          "document_title": "12 CFR Part 324 - Capital Adequacy of FDIC-Supervised Institutions",
+          "regulator": "FDIC / GovInfo / eCFR",
+          "jurisdiction": "United States",
+          "page_number": "53",
+          "chunk_id": "US_003_p53_c1",
+          "source_url": "https://www.govinfo.gov/content/pkg/CFR-2023-title12-vol5/pdf/CFR-2023-title12-vol5-part324.pdf",
+          "rerank_score": 4.679436683654785,
+          "hybrid_score": 0.6295994761393071
+        },
+        {
+          "citation_id": "C2",
+          "document_title": "12 CFR Part 324 - Capital Adequacy of FDIC-Supervised Institutions",
+          "regulator": "FDIC / GovInfo / eCFR",
+          "jurisdiction": "United States",
+          "page_number": "57",
+          "chunk_id": "US_003_p57_c1",
+          "source_url": "https://www.govinfo.gov/content/pkg/CFR-2023-title12-vol5/pdf/CFR-2023-title12-vol5-part324.pdf",
+          "rerank_score": 4.276992321014404,
+          "hybrid_score": 0.25588824615294764
+        },
+        {
+          "citation_id": "C3",
+          "document_title": "12 CFR Part 324 - Capital Adequacy of FDIC-Supervised Institutions",
+          "regulator": "FDIC / GovInfo / eCFR",
+          "jurisdiction": "United States",
+          "page_number": "90",
+          "chunk_id": "US_003_p90_c1",
+          "source_url": "https://www.govinfo.gov/content/pkg/CFR-2023-title12-vol5/pdf/CFR-2023-title12-vol5-part324.pdf",
+          "rerank_score": 4.266071319580078,
+          "hybrid_score": 0.048254485933564635
+        },
+        {
+          "citation_id": "C4",
+          "document_title": "12 CFR Part 324 - Capital Adequacy of FDIC-Supervised Institutions",
+          "regulator": "FDIC / GovInfo / eCFR",
+          "jurisdiction": "United States",
+          "page_number": "193",
+          "chunk_id": "US_003_p193_c1",
+          "source_url": "https://www.govinfo.gov/content/pkg/CFR-2023-title12-vol5/pdf/CFR-2023-title12-vol5-part324.pdf",
+          "rerank_score": 3.5774986743927,
+          "hybrid_score": 0.4221140034481961
+        }
+      ]
+    },
+    {
+      "id": "Q009",
+      "question": "What capital adequacy rules apply to Federal Reserve regulated institutions?",
+      "region_cluster": "us",
+      "expected_document_ids": [
+        "US_002"
+      ],
+      "retrieved_document_ids": [
+        "US_002",
+        "US_002",
+        "US_002",
+        "US_002"
+      ],
+      "scores": {
+        "answer_relevance": 0.4986,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness_proxy": 1.0,
+        "answer_term_coverage": 0.25
+      },
+      "status": "success",
+      "answer": "Answer:\nA Board-regulated institution must assign a risk weight of 1,250 percent to an nth-to-default credit derivative if it does not use the SSFA.\n\nApplicable Regulations:\n- \u00a7 217.43 (SSFA)\n\nReasoning:\n- According to paragraph (3) of the regulation, a Board-regulated institution that does not use the SSFA to determine a risk weight for its nth-to-default credit derivative must assign a risk weight of 1,250 percent to the exposure.\n\nCompliance Notes:\n- The institution must comply with this requirement and assign the specified risk weight if it chooses not to use the SSFA.\n\nLimitations:\n- This answer is based on the specific regulation provided and may not be applicable in all contexts or situations.\n\nCitations Used:\n- [C4] 12 CFR Part 217 - Capital Adequacy of Bank Holding Companies, Savings and Loan Holding Companies, and State Member Banks",
+      "citations": [
+        {
+          "citation_id": "C1",
+          "document_title": "12 CFR Part 217 - Capital Adequacy of Bank Holding Companies, Savings and Loan Holding Companies, and State Member Banks",
+          "regulator": "Federal Reserve / GovInfo / eCFR",
+          "jurisdiction": "United States",
+          "page_number": "98",
+          "chunk_id": "US_002_p98_c1",
+          "source_url": "https://www.govinfo.gov/content/pkg/CFR-2023-title12-vol2/pdf/CFR-2023-title12-vol2-part217.pdf",
+          "rerank_score": 3.9474196434020996,
+          "hybrid_score": 0.32217864905858734
+        },
+        {
+          "citation_id": "C2",
+          "document_title": "12 CFR Part 217 - Capital Adequacy of Bank Holding Companies, Savings and Loan Holding Companies, and State Member Banks",
+          "regulator": "Federal Reserve / GovInfo / eCFR",
+          "jurisdiction": "United States",
+          "page_number": "144",
+          "chunk_id": "US_002_p144_c1",
+          "source_url": "https://www.govinfo.gov/content/pkg/CFR-2023-title12-vol2/pdf/CFR-2023-title12-vol2-part217.pdf",
+          "rerank_score": 3.2654128074645996,
+          "hybrid_score": 0.4683120062502118
+        },
+        {
+          "citation_id": "C3",
+          "document_title": "12 CFR Part 217 - Capital Adequacy of Bank Holding Companies, Savings and Loan Holding Companies, and State Member Banks",
+          "regulator": "Federal Reserve / GovInfo / eCFR",
+          "jurisdiction": "United States",
+          "page_number": "74",
+          "chunk_id": "US_002_p74_c1",
+          "source_url": "https://www.govinfo.gov/content/pkg/CFR-2023-title12-vol2/pdf/CFR-2023-title12-vol2-part217.pdf",
+          "rerank_score": 3.2169694900512695,
+          "hybrid_score": 0.65
+        },
+        {
+          "citation_id": "C4",
+          "document_title": "12 CFR Part 217 - Capital Adequacy of Bank Holding Companies, Savings and Loan Holding Companies, and State Member Banks",
+          "regulator": "Federal Reserve / GovInfo / eCFR",
+          "jurisdiction": "United States",
+          "page_number": "4",
+          "chunk_id": "US_002_p4_c1",
+          "source_url": "https://www.govinfo.gov/content/pkg/CFR-2023-title12-vol2/pdf/CFR-2023-title12-vol2-part217.pdf",
+          "rerank_score": 2.8278398513793945,
+          "hybrid_score": 0.02033956095252701
+        }
+      ]
+    },
+    {
+      "id": "Q010",
+      "question": "What regulatory obligations may apply to a cross-border payment?",
+      "region_cluster": "india",
+      "expected_document_ids": [
+        "RBI_001"
+      ],
+      "retrieved_document_ids": [
+        "RBI_001",
+        "RBI_001",
+        "RBI_001",
+        "RBI_001"
+      ],
+      "scores": {
+        "answer_relevance": 0.6656,
+        "context_precision": 1.0,
+        "context_recall": 0.75,
+        "faithfulness_proxy": 1.0,
+        "answer_term_coverage": 0.75
+      },
+      "status": "success",
+      "answer": "Answer:\nRegulatory obligations may apply to a cross-border payment in the following areas:\n\n* Originator and beneficiary information must be included in wire transfers (C4, p. 65)\n* REs are prohibited from conducting transactions with designated persons and entities (C1, p. 67)\n* REs must ensure that all originator and beneficiary information is preserved for at least five years (C3, p. 66)\n\nApplicable Regulations:\n- Master Direction - Know Your Customer (KYC) Direction, 2016 [C4]\n\nReasoning:\n- The RBI has specified requirements for originator and beneficiary information in cross-border wire transfers to ensure transparency and prevent money laundering (C4, p. 65).\n- REs must also comply with anti-money laundering regulations by not conducting transactions with designated persons and entities (C1, p. 67).\n\nCompliance Notes:\n- REs must review existing agreements with unregulated entities within three months to ensure compliance with wire transfer instructions (C1, p. 67).\n\nLimitations:\n- The available regulatory context is insufficient to answer fully regarding the specific requirements for cross-border payments.\n\nCitations Used:\n- [C4] Master Direction - Know Your Customer (KYC) Direction, 2016, page 65\n- [C1] Master Direction - Know Your Customer (KYC) Direction, 2016, page 67",
+      "citations": [
+        {
+          "citation_id": "C1",
+          "document_title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "67",
+          "chunk_id": "RBI_001_p67_c1",
+          "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+          "rerank_score": -1.4126875400543213,
+          "hybrid_score": 0.8072707548570356
+        },
+        {
+          "citation_id": "C2",
+          "document_title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "64",
+          "chunk_id": "RBI_001_p64_c1",
+          "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+          "rerank_score": -1.4912397861480713,
+          "hybrid_score": 0.823839312129246
+        },
+        {
+          "citation_id": "C3",
+          "document_title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "66",
+          "chunk_id": "RBI_001_p66_c1",
+          "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+          "rerank_score": -1.9271860122680664,
+          "hybrid_score": 0.2700655245578209
+        },
+        {
+          "citation_id": "C4",
+          "document_title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "65",
+          "chunk_id": "RBI_001_p65_c1",
+          "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+          "rerank_score": -2.161292552947998,
+          "hybrid_score": 0.3754751062531317
+        }
+      ]
+    },
+    {
+      "id": "Q011",
+      "question": "What information should be captured for wire transfers under RBI KYC requirements?",
+      "region_cluster": "india",
+      "expected_document_ids": [
+        "RBI_001"
+      ],
+      "retrieved_document_ids": [
+        "RBI_001",
+        "RBI_001",
+        "RBI_001",
+        "RBI_001"
+      ],
+      "scores": {
+        "answer_relevance": 0.8381,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness_proxy": 1.0,
+        "answer_term_coverage": 1.0
+      },
+      "status": "success",
+      "answer": "Answer:\nFor wire transfers under RBI KYC requirements, the following information should be captured:\n\n* Name of the originator\n* Originator account number (if used to process the transaction)\n* Originator's address, national identity number, customer identification number, or date and place of birth\n* Name of the beneficiary\n* Beneficiary account number (if used to process the transaction)\n\nApplicable Regulations:\n- Master Direction - Know Your Customer (KYC) Direction, 2016 [C1]\n- Master Direction - Know Your Customer (KYC) Direction, 2016 [C2]\n\nReasoning:\nThe RBI requires accurate, complete, and meaningful originator and beneficiary information for wire transfers. This includes the name of the originator, originator account number, originator's address or identification details, name of the beneficiary, and beneficiary account number (Section 64(i) of Master Direction - Know Your Customer (KYC) Direction, 2016 [C2]). \n\nCompliance Notes:\n- Ensure that all wire transfer instructions are followed accurately to avoid any non-compliance issues.\n\nLimitations:\nNone\n\nCitations Used:\n- [C1] Master Direction - Know Your Customer (KYC) Direction, 2016, page 63\n- [C2] Master Direction - Know Your Customer (KYC) Direction, 2016, page 64",
+      "citations": [
+        {
+          "citation_id": "C1",
+          "document_title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "63",
+          "chunk_id": "RBI_001_p63_c1",
+          "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+          "rerank_score": 4.072293281555176,
+          "hybrid_score": 1.0
+        },
+        {
+          "citation_id": "C2",
+          "document_title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "64",
+          "chunk_id": "RBI_001_p64_c1",
+          "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+          "rerank_score": 0.923530101776123,
+          "hybrid_score": 0.5029482988891824
+        },
+        {
+          "citation_id": "C3",
+          "document_title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "67",
+          "chunk_id": "RBI_001_p67_c1",
+          "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+          "rerank_score": 0.418352872133255,
+          "hybrid_score": 0.25786064626338406
+        },
+        {
+          "citation_id": "C4",
+          "document_title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "71",
+          "chunk_id": "RBI_001_p71_c1",
+          "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+          "rerank_score": 0.19666825234889984,
+          "hybrid_score": 0.058718367925167124
+        }
+      ]
+    },
+    {
+      "id": "Q012",
+      "question": "What customer due diligence expectations apply under RBI KYC requirements?",
+      "region_cluster": "india",
+      "expected_document_ids": [
+        "RBI_001"
+      ],
+      "retrieved_document_ids": [
+        "RBI_001",
+        "RBI_001",
+        "RBI_001",
+        "RBI_001"
+      ],
+      "scores": {
+        "answer_relevance": 0.6876,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness_proxy": 1.0,
+        "answer_term_coverage": 0.25
+      },
+      "status": "success",
+      "answer": "Answer:\nCustomer due diligence expectations under RBI KYC requirements include obtaining the Aadhaar number or proof of possession of Aadhaar number, Permanent Account Number or equivalent e-document, and other documents as required by the Reporting Entity (RE) for individuals. For ongoing due diligence, REs may consider adopting innovations like artificial intelligence and machine learning to support effective monitoring.\n\nApplicable Regulations:\n- Master Direction - Know Your Customer (KYC) Direction, 2016 [C1]\n\nReasoning:\n- RBI requires REs to obtain specific documents from customers for customer due diligence, as stated in Chapter VI of the Master Direction. Additionally, ongoing due diligence measures may include using AI and ML technologies to support monitoring, as mentioned on page 39 of the document [C1].\n\nCompliance Notes:\n- REs must ensure that they obtain the required documents from customers and maintain up-to-date KYC records.\n\nLimitations:\n- None\n\nCitations Used:\n- [C1] Master Direction - Know Your Customer (KYC) Direction, 2016, page 39\n- [C2] Master Direction - Know Your Customer (KYC) Direction, 2016, page 23",
+      "citations": [
+        {
+          "citation_id": "C1",
+          "document_title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "39",
+          "chunk_id": "RBI_001_p39_c1",
+          "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+          "rerank_score": 1.8100436925888062,
+          "hybrid_score": 0.19814681206738632
+        },
+        {
+          "citation_id": "C2",
+          "document_title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "23",
+          "chunk_id": "RBI_001_p23_c1",
+          "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+          "rerank_score": 1.7632993459701538,
+          "hybrid_score": 0.7885715024788438
+        },
+        {
+          "citation_id": "C3",
+          "document_title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "24",
+          "chunk_id": "RBI_001_p24_c1",
+          "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+          "rerank_score": 0.673674464225769,
+          "hybrid_score": 0.1419411775010558
+        },
+        {
+          "citation_id": "C4",
+          "document_title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+          "regulator": "RBI",
+          "jurisdiction": "India",
+          "page_number": "59",
+          "chunk_id": "RBI_001_p59_c1",
+          "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+          "rerank_score": 0.49592670798301697,
+          "hybrid_score": 0.25134699796002
+        }
+      ]
+    },
+    {
+      "id": "Q013",
+      "question": "What investor protection obligations apply to retail clients under MiFID II?",
+      "region_cluster": "europe",
+      "expected_document_ids": [
+        "EU_001",
+        "EU_003"
+      ],
+      "retrieved_document_ids": [
+        "EU_003",
+        "EU_003",
+        "EU_001",
+        "EU_003"
+      ],
+      "scores": {
+        "answer_relevance": 0.6672,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness_proxy": 1.0,
+        "answer_term_coverage": 0.75
+      },
+      "status": "success",
+      "answer": "Answer:\nFirms must assess the appropriateness of investment products for retail clients under MiFID II, considering their knowledge and experience.\n\nApplicable Regulations:\n- Article 24(2) of MiFID II\n- Article 25(3) of MiFID II\n- Article 56(1), second subparagraph of the MiFID II Delegated Regulation\n\nReasoning:\nFirms must understand the characteristics, nature, and features of investment products to assess their appropriateness for clients (C2). They should consider multiple key factors when categorizing investment products, including complexity, optionality elements, financial leverage, and liquidity (C1). Firms must also ensure that client information is reliable and consistent, without unduly relying on self-assessment (C4).\n\nCompliance Notes:\n- Firms should implement procedures to assess the appropriateness of bundled packages, considering both investment products and ancillary services.\n- Firms should take reasonable steps to check the reliability, accuracy, and consistency of client information.\n\nLimitations:\nNone\n\nCitations Used:\n- [C1] Guidelines on certain aspects of the MiFID II appropriateness and execution-only requirements, page 16\n- [C2] Guidelines on certain aspects of the MiFID II appropriateness and execution-only requirements, page 15\n- [C4] Guidelines on certain aspects of the MiFID II appropriateness and execution-only requirements, page 12",
+      "citations": [
+        {
+          "citation_id": "C1",
+          "document_title": "Guidelines on certain aspects of the MiFID II appropriateness and execution-only requirements",
+          "regulator": "ESMA",
+          "jurisdiction": "European Union",
+          "page_number": "16",
+          "chunk_id": "EU_003_p16_c1",
+          "source_url": "https://www.esma.europa.eu/sites/default/files/library/esma35-43-3006_gls_on_certain_aspects_of_the_mifid_ii_appropriateness_and_execution-only_requirements_en.pdf",
+          "rerank_score": 2.371774673461914,
+          "hybrid_score": 0.03142773743166338
+        },
+        {
+          "citation_id": "C2",
+          "document_title": "Guidelines on certain aspects of the MiFID II appropriateness and execution-only requirements",
+          "regulator": "ESMA",
+          "jurisdiction": "European Union",
+          "page_number": "15",
+          "chunk_id": "EU_003_p15_c1",
+          "source_url": "https://www.esma.europa.eu/sites/default/files/library/esma35-43-3006_gls_on_certain_aspects_of_the_mifid_ii_appropriateness_and_execution-only_requirements_en.pdf",
+          "rerank_score": 1.6733407974243164,
+          "hybrid_score": 0.08837690122500046
+        },
+        {
+          "citation_id": "C3",
+          "document_title": "Directive 2014/65/EU on markets in financial instruments (MiFID II)",
+          "regulator": "European Parliament and Council / EUR-Lex",
+          "jurisdiction": "European Union",
+          "page_number": "50",
+          "chunk_id": "EU_001_p50_c1",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32014L0065",
+          "rerank_score": 1.4379647970199585,
+          "hybrid_score": 0.16942611481852382
+        },
+        {
+          "citation_id": "C4",
+          "document_title": "Guidelines on certain aspects of the MiFID II appropriateness and execution-only requirements",
+          "regulator": "ESMA",
+          "jurisdiction": "European Union",
+          "page_number": "12",
+          "chunk_id": "EU_003_p12_c1",
+          "source_url": "https://www.esma.europa.eu/sites/default/files/library/esma35-43-3006_gls_on_certain_aspects_of_the_mifid_ii_appropriateness_and_execution-only_requirements_en.pdf",
+          "rerank_score": 1.332298994064331,
+          "hybrid_score": 0.34069249005818714
+        }
+      ]
+    },
+    {
+      "id": "Q014",
+      "question": "What obligations apply to broker-dealers when making recommendations to retail customers?",
+      "region_cluster": "us",
+      "expected_document_ids": [
+        "US_001"
+      ],
+      "retrieved_document_ids": [
+        "US_001",
+        "US_001",
+        "US_001",
+        "US_001"
+      ],
+      "scores": {
+        "answer_relevance": 0.8506,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness_proxy": 1.0,
+        "answer_term_coverage": 1.0
+      },
+      "status": "success",
+      "answer": "Answer:\nBroker-dealers have two main obligations when making recommendations to retail customers: the Disclosure Obligation and the Care Obligation.\n\nApplicable Regulations:\n- Regulation Best Interest (SEC, 2019) [C1]\n- FINRA rules (not explicitly required by regulation, but referenced as a basis for suitability requirements)\n\nReasoning:\nBroker-dealers must disclose material facts about their relationship with the customer, including fees and costs, under the Disclosure Obligation [C4]. They must also exercise reasonable diligence, care, and skill when making recommendations, considering potential risks, rewards, and costs in light of the customer's investment profile, under the Care Obligation [C1].\n\nCompliance Notes:\n- Broker-dealers should maintain documentation regarding their basis for each recommendation, including an evaluation of recommended securities transactions or investment strategies against similar available alternatives.\n\nLimitations:\nNone\n\nCitations Used:\n- [C1] Regulation Best Interest: The Broker-Dealer Standard of Conduct, page 554\n- [C2] Regulation Best Interest: The Broker-Dealer Standard of Conduct, page 290\n- [C3] Regulation Best Interest: The Broker-Dealer Standard of Conduct, page 555\n- [C4] Regulation Best Interest: The Broker-Dealer Standard of Conduct, page 14",
+      "citations": [
+        {
+          "citation_id": "C1",
+          "document_title": "Regulation Best Interest: The Broker-Dealer Standard of Conduct",
+          "regulator": "SEC",
+          "jurisdiction": "United States",
+          "page_number": "554",
+          "chunk_id": "US_001_p554_c1",
+          "source_url": "https://www.sec.gov/files/rules/final/2019/34-86031.pdf",
+          "rerank_score": 8.214244842529297,
+          "hybrid_score": 0.15227231174027483
+        },
+        {
+          "citation_id": "C2",
+          "document_title": "Regulation Best Interest: The Broker-Dealer Standard of Conduct",
+          "regulator": "SEC",
+          "jurisdiction": "United States",
+          "page_number": "290",
+          "chunk_id": "US_001_p290_c1",
+          "source_url": "https://www.sec.gov/files/rules/final/2019/34-86031.pdf",
+          "rerank_score": 7.931748390197754,
+          "hybrid_score": 0.43478385557147586
+        },
+        {
+          "citation_id": "C3",
+          "document_title": "Regulation Best Interest: The Broker-Dealer Standard of Conduct",
+          "regulator": "SEC",
+          "jurisdiction": "United States",
+          "page_number": "555",
+          "chunk_id": "US_001_p555_c1",
+          "source_url": "https://www.sec.gov/files/rules/final/2019/34-86031.pdf",
+          "rerank_score": 7.853623390197754,
+          "hybrid_score": 0.07319169300983146
+        },
+        {
+          "citation_id": "C4",
+          "document_title": "Regulation Best Interest: The Broker-Dealer Standard of Conduct",
+          "regulator": "SEC",
+          "jurisdiction": "United States",
+          "page_number": "14",
+          "chunk_id": "US_001_p14_c1",
+          "source_url": "https://www.sec.gov/files/rules/final/2019/34-86031.pdf",
+          "rerank_score": 7.688026428222656,
+          "hybrid_score": 0.4409059434802518
+        }
+      ]
+    },
+    {
+      "id": "Q015",
+      "question": "What are the key Basel III capital adequacy concepts?",
+      "region_cluster": "global",
+      "expected_document_ids": [
+        "BASEL_001",
+        "BASEL_002"
+      ],
+      "retrieved_document_ids": [
+        "BASEL_002",
+        "BASEL_001",
+        "BASEL_001",
+        "BASEL_001"
+      ],
+      "scores": {
+        "answer_relevance": 0.7022,
+        "context_precision": 1.0,
+        "context_recall": 0.5,
+        "faithfulness_proxy": 1.0,
+        "answer_term_coverage": 0.75
+      },
+      "status": "success",
+      "answer": "Answer:\nThe key Basel III capital adequacy concepts include:\n\n* Higher minimum levels of capital (Common Equity Tier 1 (CET1), Tier 1 and total capital ratios)\n* Improved quality of regulatory capital, with CET1 becoming the predominant form\n* Enhanced risk coverage in all areas, including market risk and operational risk\n* Introduction of an output floor for banks using an internal ratings-based (IRB) approach\n* Leverage ratio to restrict banks' leverage and complement risk-based capital requirements\n\nApplicable Regulations:\n- Basel III framework [C1]\n\nReasoning:\n- The Basel III framework aims to increase the banking sector's ability to absorb shocks, maintain lending to the real economy, improve risk management and governance, and enhance bank disclosures. It introduces higher minimum levels of capital, improved quality of regulatory capital, and enhanced risk coverage in all areas. [C1]\n\nCompliance Notes:\n- Banks must implement the Basel III framework to meet the new capital adequacy requirements.\n\nLimitations:\n- None\n\nCitations Used:\n- [C1] Basel III: A global regulatory framework for more resilient banks and banking systems, page 1\n- [C2] Basel III: Finalising post-crisis reforms, page 19 (referenced in C1)\n- [C3] Basel III: Finalising post-crisis reforms, page 13 (referenced in C1)\n- [C4] Basel III: Finalising post-crisis reforms, page 11 (referenced in C1)",
+      "citations": [
+        {
+          "citation_id": "C1",
+          "document_title": "Basel III: A global regulatory framework for more resilient banks and banking systems",
+          "regulator": "BIS Basel Committee",
+          "jurisdiction": "Global",
+          "page_number": "1",
+          "chunk_id": "BASEL_002_p1_c1",
+          "source_url": "https://www.bis.org/publ/bcbs189.pdf",
+          "rerank_score": 2.3386311531066895,
+          "hybrid_score": 0.01564874083650347
+        },
+        {
+          "citation_id": "C2",
+          "document_title": "Basel III: Finalising post-crisis reforms",
+          "regulator": "BIS Basel Committee",
+          "jurisdiction": "Global",
+          "page_number": "19",
+          "chunk_id": "BASEL_001_p19_c1",
+          "source_url": "https://www.bis.org/bcbs/publ/d424.pdf",
+          "rerank_score": 1.667163610458374,
+          "hybrid_score": 0.65
+        },
+        {
+          "citation_id": "C3",
+          "document_title": "Basel III: Finalising post-crisis reforms",
+          "regulator": "BIS Basel Committee",
+          "jurisdiction": "Global",
+          "page_number": "13",
+          "chunk_id": "BASEL_001_p13_c1",
+          "source_url": "https://www.bis.org/bcbs/publ/d424.pdf",
+          "rerank_score": 1.42156183719635,
+          "hybrid_score": 0.031445029316095524
+        },
+        {
+          "citation_id": "C4",
+          "document_title": "Basel III: Finalising post-crisis reforms",
+          "regulator": "BIS Basel Committee",
+          "jurisdiction": "Global",
+          "page_number": "11",
+          "chunk_id": "BASEL_001_p11_c1",
+          "source_url": "https://www.bis.org/bcbs/publ/d424.pdf",
+          "rerank_score": 1.4129321575164795,
+          "hybrid_score": 0.34888222276010356
+        }
+      ]
+    }
+  ]
+}
